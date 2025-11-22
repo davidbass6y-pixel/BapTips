@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BapTips - Your AI Tip Assistant</title>
+
+  <!-- Use the 🧠 emoji as favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1 style="color: red;">🧠 BapTips 🧠</h1>
+
+    <p>Your friendly AI for smart daily tips!</p>
+  </header>
+
+  <main>
+    <div class="chat-box">
+      <textarea id="userInput" placeholder="Ask BapTips for a tip..."></textarea>
+      <button onclick="getTip()">Get Tip</button>
+    </div>
+    <div class="response" id="responseArea"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 BapTips | Powered by David Bassey</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
